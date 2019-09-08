@@ -12,6 +12,13 @@ Standard | Simple (90°) | Complex (45°)
 --------- | ------------ | ---------------
 ![image](https://user-images.githubusercontent.com/4563971/64493772-a5c24880-d284-11e9-9e96-2181d039ef9e.png) | ![image](https://user-images.githubusercontent.com/4563971/64493774-a955cf80-d284-11e9-86e4-975f1ec76d56.png) | ![image](https://user-images.githubusercontent.com/4563971/64493775-ac50c000-d284-11e9-8cda-522bfffcc230.png)
 
+Here's some examples:
+
+Simple (90°) | Complex (45°)
+---- | ----
+![gif_01](https://user-images.githubusercontent.com/4563971/64494164-bcb76980-d289-11e9-9623-07eaaeb2bedb.gif) | ![gif_02](https://user-images.githubusercontent.com/4563971/64494165-bd500000-d289-11e9-8bc5-51a68be76d93.gif)
+![gif_03](https://user-images.githubusercontent.com/4563971/64494166-bd500000-d289-11e9-922e-b51c526f9590.gif) | ![gif_04](https://user-images.githubusercontent.com/4563971/64494167-bd500000-d289-11e9-88bd-26fd6f53d62c.gif)
+
 # Configuration
 
 You can configure a lot of aspects of the plugin in the menu that can be found in
