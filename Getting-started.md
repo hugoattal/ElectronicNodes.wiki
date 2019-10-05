@@ -8,13 +8,13 @@ Welcome to the **Electronic** Nodes wiki!
 
 The plugin introduces two new wire styles: "Simple" and "Complex"
 
-Standard | Simple (90°) | Complex (45°)
+Standard | Manhattan (90°) | Subway (45°)
 --------- | ------------ | ---------------
 ![image](https://user-images.githubusercontent.com/4563971/64493772-a5c24880-d284-11e9-9e96-2181d039ef9e.png) | ![image](https://user-images.githubusercontent.com/4563971/64493774-a955cf80-d284-11e9-86e4-975f1ec76d56.png) | ![image](https://user-images.githubusercontent.com/4563971/64493775-ac50c000-d284-11e9-8cda-522bfffcc230.png)
 
-Here's some examples:
+Here're some examples:
 
-Simple (90°) | Complex (45°)
+Manhattan (90°) | Subway (45°)
 ---- | ----
 ![gif_01](https://user-images.githubusercontent.com/4563971/64494164-bcb76980-d289-11e9-9623-07eaaeb2bedb.gif) | ![gif_02](https://user-images.githubusercontent.com/4563971/64494165-bd500000-d289-11e9-8bc5-51a68be76d93.gif)
 ![gif_03](https://user-images.githubusercontent.com/4563971/64494166-bd500000-d289-11e9-922e-b51c526f9590.gif) | ![gif_04](https://user-images.githubusercontent.com/4563971/64494167-bd500000-d289-11e9-88bd-26fd6f53d62c.gif)
@@ -25,7 +25,19 @@ You can configure a lot of aspects of the plugin in the menu that can be found i
 
 `Edit` / `Editor Preferences` / `Plugins` / `Electronic Nodes Plugin`
 
-![image](https://user-images.githubusercontent.com/4563971/64493882-2df51d80-d286-11e9-90ae-e9ee85e56468.png)
+![image](https://user-images.githubusercontent.com/4563971/66260719-c1a50580-e7c2-11e9-86d9-4f1e0735ec30.png)
+
+# Wire alignment
+
+You can choose your preference to align the wire to right or to the left.
+
+![wireAlignement](https://user-images.githubusercontent.com/4563971/66260758-645d8400-e7c3-11e9-9769-6c0e091fa64f.gif)
+
+# Wire priority
+
+If you connect a wire from a pin to a node, or from a node to a pin, you can choose the priority of alignment.
+
+![wirePriority](https://user-images.githubusercontent.com/4563971/66260768-7f2ff880-e7c3-11e9-955d-245d8eb7fb44.gif)
 
 # Bubbles
 
