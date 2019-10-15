@@ -1,37 +1,57 @@
-### Frequently Asked Questions of Electronic Nodes plugin
+# Frequently Asked Questions of Electronic Nodes plugin
 
----
-
-> How can I change the wire style?
+## How can I change the wire style?
 
 You can find this in `Edit`/`Editor Preferences`/`Plugins`/`Electronic Nodes Plugin`/`Wire Style`.
 
----
-
-> How can change the radius of the corners? the horizontal offset? the bubbles speed?
+## How can change the radius of the corners? The horizontal offset? The bubbles speed?
 
 You can find every options in `Edit`/`Editor Preferences`/`Plugins`/`Electronic Nodes Plugin`.
 
----
+## How can I activate/disable the arrows?
 
-> How can I activate/disable the arrows?
+It's actually a built-in option of U4.
 
-It's actually a built-in option of U4. You can find it under `Edit`/`Editor Preferences`/`Content Editors`/Blueprint Editor`/`Draw midpoint arrows in Blueprints`.
+You can find it under `Edit`/`Editor Preferences`/`Content Editors`/Blueprint Editor`/`Draw midpoint arrows in Blueprints`.
 
----
-
-> Does it works on the material editor?
+## Does it work on the material editor?
 
 Yes! It works both on Blueprints and materials!
 
----
+## What if I stop using the plugin?
 
-> What if I stop using the plugin?
+Then your blueprints will go back to previous behavior (aka spaghetti).
 
-Then your blueprints will go back to previous behavior (aka spaghetti). The plugin only modify how the engine render the wires, it does not modify your project! (So you can use it while your colleague doesn't have the plugin)
+The plugin only modify how the engine render the wires, it does not modify your project! (So you can use it while your colleague doesn't have the plugin)
 
----
+## How to install Electronic Nodes on previous version of the engine? On custom build?
 
-> How can I help you with the plugin?
+You'll have to compile the plugin for your engine, don't worry, it's really simple.
+
+- Download the latest engine version (so that you get the last version of the plugin)
+- Install "*Electronic Nodes*" on that engine version
+- You'll find the plugin folder under "C:\Program Files\Epic Games\UE_4.23\Engine\Plugins\Marketplace" (or equivalent)
+- Copy the folder "*ElectronicNodes*" in a project with an old engine version under the folder "Plugins"
+- Launch the project with the old Unreal Engine, it will rebuild the plugin for that engine version
+- Once done, copy the folder "*ElectronicNodes*" in your project inside the "Marketplace" folder of your old Engine version
+
+## The compilation of the plugin fail...
+
+Go in your project folder and edit the file `Plugins/ElectronicNodes/ElectronicNodes.uplugin`.
+
+Change the value of `EngineVersion` to whatever engine version you're using (ex: `"EngineVersion": "4.20.0"`)
+
+## I'm using Linux, how can I get the plugin to work?
+
+Well, there's not official, nor (working) unofficial way I'm aware of that allow you to download marketplace content directly for Linux...
+
+It's on Epic side, I can't do much about it... but still, the plugin should work on Linux. Here's what you can do:
+
+- Obtain the asset
+  - Solution 1: you have a VM with windows, you install the launcher and download the asset
+  - Solution 2: you have a friend with windows, you ask him to install the launcher and download the asset
+- Follow the "How to install Electronic Nodes on previous version of the engine? On custom build?" section
+
+## How can I help you with the plugin?
 
 Give some feedback and speak about it on social networks and with your colleagues :)
