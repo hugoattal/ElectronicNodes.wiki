@@ -41,6 +41,8 @@ Go in your project folder and edit the file `Plugins/ElectronicNodes/ElectronicN
 
 Change the value of `EngineVersion` to whatever engine version you're using (ex: `"EngineVersion": "4.20.0"`)
 
+You can also try to remove the `Binaries` and `Intermediate` folders from the `ElectronicNodes` folder.
+
 ## I'm using Linux, how can I get the plugin to work?
 
 Well, there's not official, nor (working) unofficial way I'm aware of that allow you to download marketplace content directly for Linux...
