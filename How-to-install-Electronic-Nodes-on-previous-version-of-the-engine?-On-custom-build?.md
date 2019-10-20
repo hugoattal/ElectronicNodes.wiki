@@ -1,5 +1,3 @@
-# How to install Electronic Nodes on previous version of the engine? On custom build?
-
 You'll have to compile the plugin yourself! But don't worry, it's not that difficult ;)
 
 ## Step 1 - Install Electronic Nodes to a "standard engine"
