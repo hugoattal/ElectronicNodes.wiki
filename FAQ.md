@@ -31,7 +31,7 @@ You'll have to compile the plugin for your engine, don't worry, it's really simp
 - Download the latest engine version (so that you get the last version of the plugin)
 - Install "*Electronic Nodes*" on that engine version
 - You'll find the plugin folder under `C:\Program Files\Epic Games\UE_4.23\Engine\Plugins\Marketplace` (or equivalent)
-- Copy the folder `ElectronicNodes` into a project with an old engine version under the folder `Plugins`
+- Copy the folder `ElectronicNodes` into a project with an old engine version under the folder `Plugins` (Create it at the same level of the `.uproject` file if it does not exist)
 - Launch the project with the old Unreal Engine, it will rebuild the plugin for that engine version
 - Once done, copy the folder `ElectronicNodes` in your project inside the "Marketplace" folder of your old Engine version
 
