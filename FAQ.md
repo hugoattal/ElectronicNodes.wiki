@@ -35,6 +35,8 @@ You'll have to compile the plugin for your engine, don't worry, it's really simp
 - Launch the project with the old Unreal Engine, it will rebuild the plugin for that engine version
 - Once done, copy the folder `ElectronicNodes` in your project inside the "Marketplace" folder of your old Engine version
 
+[For a more comprehensive tutorial, go here 😉](https://github.com/TheHerobrine/ElectronicNodes/wiki/How-to-install-Electronic-Nodes-on-previous-version-of-the-engine%3F-On-custom-build%3F)
+
 ## The compilation of the plugin fail...
 
 Go in your project folder and edit the file `Plugins/ElectronicNodes/ElectronicNodes.uplugin`.
