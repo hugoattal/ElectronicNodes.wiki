@@ -59,7 +59,8 @@ Launch your project (you can do it by clicking on your `.uproject` file).
 ![image](https://user-images.githubusercontent.com/4563971/67168501-78011100-f3a5-11e9-9471-ce1ed9c147b8.png)
 
 When you have this window, click `Yes`, and it will start compiling the plugin!
-(Don't forget to click on the `Show log` button. If there's an error it could greatly help to solve it)
+
+(⚠️ Don't forget to click on the `Show log` button. If there's an error it could greatly help to solve it)
 
 ![image](https://user-images.githubusercontent.com/4563971/67168514-9535df80-f3a5-11e9-9f95-64c2b224d575.png)
 
