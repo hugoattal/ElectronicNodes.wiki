@@ -45,6 +45,18 @@ Change the value of `EngineVersion` to whatever engine version you're using (ex:
 
 You can also try to remove the `Binaries` and `Intermediate` folders from the `ElectronicNodes` folder.
 
+## The compilation of the plugin fail with `class "FString" Not have "ToString" Member`
+
+Well you may have a pretty old version of the engine... (4.18 for instance)
+- Solution 1: just use the (pretty old) version of Electronic Nodes for the 4.20. There're less features, but it should compile fine.
+
+- Solution 2: update the code
+  - Find the `ENConnectionDrawingPolicy.cpp` file inside `Plugins/ElectronicNodes/Source/ElectronicNodes/Private`
+  - Open it with a code editor (notepad, notepad++, sublime text, visual studio, whatever)
+  - Replace every instance of `.ToString() == "exec"` by `.Equals(TEXT("exec"))`
+  - Save and delete the folder `Binaries` and `Intermediate` from `/Plugins/ElectronicNodes`
+  - Launch your project.
+
 ## I'm using Linux, how can I get the plugin to work?
 
 Well, there's not official, nor (working) unofficial way I'm aware of that allow you to download marketplace content directly for Linux...
