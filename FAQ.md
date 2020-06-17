@@ -70,9 +70,11 @@ It's on Epic side, I can't do much about it... but still, the plugin should work
 
 ## I can't package my game with the plugin activated
 
-There can be two main reason for this:
-- Your project is blueprint based. In that case, just create a dummy C++ class and delete it right away. It won't change anything for your project, but you won't have any compilation problem.
-- You updated from an old version of Electronic Nodes. The settings format changed, so just go to "Edit/Editor Preferences/Electronic Nodes", change anything and save it to update the saved settings.
+There can be two reasons for this:
+- Your project is blueprint based.
+  - Solution: In this case, just create a dummy C++ class and delete it right away. It won't change anything for your project, but you won't have any compilation problem.
+- You updated from an old version of Electronic Nodes.
+  - Solution: The settings format changed, so just go to "Edit/Editor Preferences/Electronic Nodes", change anything and save it to update the saved settings.
 
 ## How can I help you with the plugin?
 
