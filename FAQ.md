@@ -68,6 +68,12 @@ It's on Epic side, I can't do much about it... but still, the plugin should work
   - Solution 2: you have a friend with windows, you ask him to install the launcher and download the asset
 - Follow the "How to install Electronic Nodes on previous version of the engine? On custom build?" section
 
+## I can't package my game with the plugin activated
+
+There can be two main reason for this:
+- Your project is blueprint based. In that case, just create a dummy C++ class and delete it right away. It won't change anything for your project, but you won't have any compilation problem.
+- You updated from an old version of Electronic Nodes. The settings format changed, so just go to "Edit/Editor Preferences/Electronic Nodes", change anything and save it to update the saved settings.
+
 ## How can I help you with the plugin?
 
 Give some feedback and speak about it on social networks and with your colleagues :)
