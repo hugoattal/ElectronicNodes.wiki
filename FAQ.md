@@ -12,7 +12,7 @@ You can find every options in `Edit`/`Editor Preferences`/`Plugins`/`Electronic 
 
 It's actually a built-in option of U4.
 
-You can find it under `Edit`/`Editor Preferences`/`Content Editors`/Blueprint Editor`/`Draw midpoint arrows in Blueprints`.
+You can find it under `Edit`/`Editor Preferences`/`Content Editors`/`Blueprint Editor`/`Draw midpoint arrows in Blueprints`.
 
 ## Does it work on the material editor?
 
