@@ -1,1 +1,1 @@
-Electronic Nodes is an Unreal Engine 4 plugin that you can find on the [Unreal Engine Markeplace](https://unrealengine.com/marketplace/en-US/slug/electronic-nodes).
+Electronic Nodes is an Unreal Engine 4 plugin that you can find on the [Unreal Engine Marketplace](https://unrealengine.com/marketplace/en-US/slug/electronic-nodes).
