@@ -1,5 +1,17 @@
 # Frequently Asked Questions of Electronic Nodes plugin
 
+## How to activate the plugin?
+
+If you're still with the old wire style, you might need to activate the plugin `Edit`/`Plugins`/.
+
+Find "Electronic Nodes" (you can search it in the top right corner) and enable it. You'll need a restart.
+
+## How can I make Electronic Nodes to be applied on every project?
+
+Find the plugin installation folder, it should be something like: `D:\Program Files\Epic Games\UE_4.26\Engine\Plugins\Marketplace\ElectronicNodes`.
+
+Open the `ElectronicNodes.uplugin` file with a text editor and add `"EnabledByDefault": true,` bellow the `"Installed": true,` line.
+
 ## How can I change the wire style?
 
 You can find this in `Edit`/`Editor Preferences`/`Plugins`/`Electronic Nodes Plugin`/`Wire Style`.
