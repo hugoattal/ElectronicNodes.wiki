@@ -18,7 +18,7 @@ You can find this in `Edit`/`Editor Preferences`/`Plugins`/`Electronic Nodes Plu
 
 ## How can change the radius of the corners? The horizontal offset? The bubbles speed?
 
-You can find every options in `Edit`/`Editor Preferences`/`Plugins`/`Electronic Nodes Plugin`.
+You can find every option in `Edit`/`Editor Preferences`/`Plugins`/`Electronic Nodes Plugin`.
 
 ## How can I activate/disable the arrows?
 
@@ -39,7 +39,7 @@ The plugin only modify how the engine render the wires, it does not modify your 
 ## Is it compatible with other plugins (like Blueprint Assist or Node Graph Assistant)?
 
 Yes it is... to some extents. Electronic Nodes is 100% compatible with BPA. But there's some feature of NGA that may be missing.
-To make the most of both plugin, you can set a master activate/deactivate shortcut for Electronic Nodes (on "Editor Preferences/Keyboard shortcuts"), so that you can temporary deactivate Electronic Nodes.
+To make the most of both plugin, you can set a master activate/deactivate shortcut for Electronic Nodes (on "Editor Preferences/Keyboard shortcuts"), so that you can temporarily deactivate Electronic Nodes.
 
 ## How to install Electronic Nodes on previous version of the engine? On custom build?
 
@@ -76,7 +76,7 @@ Well you may have a pretty old version of the engine... (4.18 for instance)
 
 ## I'm using Linux, how can I get the plugin to work?
 
-Well, there's not official, nor (working) unofficial way I'm aware of that allow you to download marketplace content directly for Linux...
+Well, there's no official, nor (working) unofficial way I'm aware of that allows you to download marketplace content directly for Linux...
 
 It's on Epic side, I can't do much about it... but still, the plugin should work on Linux. Here's what you can do:
 
