@@ -39,7 +39,7 @@ The plugin only modify how the engine render the wires, it does not modify your 
 ## Is it compatible with other plugins (like Blueprint Assist or Node Graph Assistant)?
 
 Yes it is... to some extents. Electronic Nodes is 100% compatible with BPA. But there's some feature of NGA that may be missing.
-To make the most of both plugin, you can set a master activate/deactivate shortcut for Electronic Nodes (on "Editor Preferences/Keyboard shortcuts"), so that you can temporarily deactivate Electronic Nodes. You'll also need to disable "Use Hot Patch" on the Electronic Nodes settings and restart your engine.
+To make the most of both plugins, you can set a master activate/deactivate shortcut for Electronic Nodes (on `Editor Preferences/Keyboard shortcuts`), so that you can temporarily deactivate Electronic Nodes. You'll also need to disable "Use Hot Patch" on the Electronic Nodes settings and restart your engine.
 
 ## How to install Electronic Nodes on previous version of the engine? On custom build?
 
