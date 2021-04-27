@@ -36,9 +36,7 @@ Then your blueprints will go back to previous behavior (aka spaghetti).
 
 The plugin only modify how the engine render the wires, it does not modify your project! (So you can use it while your colleague doesn't have the plugin)
 
-## Is it compatible with other plugins (like [Blueprint Assist
-](https://www.unrealengine.com/marketplace/en-US/product/blueprint-assist) or [Node Graph Assistant
-](https://www.unrealengine.com/marketplace/en-US/product/node-graph-assistant))?
+## Is it compatible with other plugins (like Blueprint Assist or Node Graph Assistant)?
 
 Yes it is... to some extents. Electronic Nodes is 100% compatible with BPA. But there's some feature of NGA that may be missing.
 To make the most of both plugin, you can set a master activate/deactivate shortcut for Electronic Nodes (on "Editor Preferences/Keyboard shortcuts"), so that you can temporary deactivate Electronic Nodes.
