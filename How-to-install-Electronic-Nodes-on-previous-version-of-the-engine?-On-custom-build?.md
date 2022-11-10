@@ -2,7 +2,7 @@ You'll have to compile the plugin yourself! But don't worry, it's not that diffi
 
 ## Step 1 - Install Electronic Nodes to a "standard engine"
 
-Just go the epic launcher, and download the last unreal engine version under the tab "Library". (Yes, the screen will be in French, but you shouldn't be lost 😛)
+Just go to the epic launcher, and download the last unreal engine version under the tab "Library". (Yes, the screenshots are in French, but you shouldn't get lost 😛)
 
 ![image](https://user-images.githubusercontent.com/4563971/67168266-ef817100-f3a2-11e9-861a-57ae93f17c42.png)
 
